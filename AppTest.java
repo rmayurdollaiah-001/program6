@@ -3,7 +3,7 @@ public class AppTest {
 
     public static void main(String[] args) {
 
-        int a = 20;
+        int a = 10;
         int b = 20;
 
         int sum = a + b;
@@ -13,7 +13,7 @@ public class AppTest {
         System.out.println("Value of b: " + b);
         System.out.println("Calculated sum: " + sum);
 
-        if (sum == 341) {
+        if (sum == 30) {
             System.out.println("Test Passed Successfully!");
         } else {
             throw new RuntimeException("Test failed.");
